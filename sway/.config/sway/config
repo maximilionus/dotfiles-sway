@@ -208,6 +208,8 @@ hide_edge_borders smart
 for_window [class=".*"] inhibit_idle fullscreen
 for_window [app_id=".*"] inhibit_idle fullscreen
 
+for_window [class=".*"] allow_tearing yes
+
 for_window [app_id="firefox" title="Picture-in-Picture"] \
     floating enable, sticky enable, resize set width 800 height 450
 
